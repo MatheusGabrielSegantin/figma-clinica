@@ -1,0 +1,928 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "oe06z1a",
+			"type": "frame",
+			"name": "Tela 1 (Desktop)",
+			"preset": "desktop",
+			"x": -235,
+			"y": 29,
+			"w": 1440,
+			"h": 900,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "h9rhtjr",
+					"type": "image",
+					"name": "Captura de tela 2026-12-04 162351.png (cópia)",
+					"src": "imagens/Captura de tela 2026-12-04 162351.png",
+					"fit": "cover",
+					"x": -132,
+					"y": 198,
+					"w": 21,
+					"h": 25,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "4ibtmu9",
+					"type": "group",
+					"name": "Clínica vet",
+					"x": -163,
+					"y": 48,
+					"w": 404,
+					"h": 91,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "lxqiqiv",
+							"type": "image",
+							"name": "Captura de tela 2026-12-04 162351.png",
+							"src": "imagens/Captura de tela 2026-12-04 162351.png",
+							"fit": "cover",
+							"x": -163,
+							"y": 48,
+							"w": 65,
+							"h": 77,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "s3545ad",
+							"type": "text",
+							"name": "Texto 1",
+							"text": "Clínica",
+							"x": -88,
+							"y": 58,
+							"w": 200,
+							"h": 40,
+							"fontSize": 38,
+							"fontWeight": 800,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "p9w7pyx",
+							"type": "text",
+							"name": "Texto 1 (cópia)",
+							"text": "Vet",
+							"x": 41,
+							"y": 58,
+							"w": 200,
+							"h": 40,
+							"fontSize": 38,
+							"fontWeight": 800,
+							"fontFamily": "Inter",
+							"color": "#08A5BD",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "vsq3dll",
+							"type": "text",
+							"name": "Texto 3",
+							"text": "Gestão Veterinária",
+							"x": -84,
+							"y": 99,
+							"w": 200,
+							"h": 40,
+							"fontSize": 15,
+							"fontWeight": 400,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "1nkrops",
+					"type": "group",
+					"name": "Menu",
+					"x": 312,
+					"y": 74,
+					"w": 517,
+					"h": 40,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "yzg2e7a",
+							"type": "text",
+							"name": "Texto 4",
+							"text": "Início",
+							"x": 312,
+							"y": 74,
+							"w": 200,
+							"h": 40,
+							"fontSize": 18,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "l9ivwbc",
+							"type": "text",
+							"name": "Texto 4 (cópia)",
+							"text": "Recursos",
+							"x": 401,
+							"y": 74,
+							"w": 200,
+							"h": 40,
+							"fontSize": 18,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "qppp2hd",
+							"type": "text",
+							"name": "Texto 4 (cópia) (cópia)",
+							"text": "Benefícios",
+							"x": 513,
+							"y": 74,
+							"w": 200,
+							"h": 40,
+							"fontSize": 18,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "fphfa7b",
+							"type": "text",
+							"name": "Texto 4 (cópia) (cópia) (cópia)",
+							"text": "Como funciona",
+							"x": 629,
+							"y": 74,
+							"w": 200,
+							"h": 40,
+							"fontSize": 18,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#111111",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "jomht54",
+					"type": "group",
+					"name": "Botão área do veterinario",
+					"x": 935,
+					"y": 53,
+					"w": 277,
+					"h": 57,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "1zo5fl0",
+							"type": "image",
+							"name": "stethoscope.png",
+							"src": "imagens/stethoscope.png",
+							"fit": "cover",
+							"x": 944,
+							"y": 67,
+							"w": 26,
+							"h": 27,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						},
+						{
+							"id": "0ztnyh7",
+							"type": "rect",
+							"name": "Retângulo 1",
+							"x": 935,
+							"y": 53,
+							"w": 215,
+							"h": 57,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#12656B",
+							"strokeWidth": 4,
+							"radius": 9,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": []
+						},
+						{
+							"id": "je4uiqe",
+							"type": "text",
+							"name": "Texto 8",
+							"text": "Área do veterinário",
+							"x": 977,
+							"y": 69,
+							"w": 235,
+							"h": 40,
+							"fontSize": 18,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#12656B",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "742glsw",
+					"type": "rect",
+					"name": "Retângulo 2",
+					"x": -145,
+					"y": 196,
+					"w": 288,
+					"h": 29,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 10,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-742glsw",
+							"type": "solid",
+							"color": "#35c0b5",
+							"opacity": 0.3,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "j5avn96",
+					"type": "text",
+					"name": "Texto 9",
+					"text": "Sistema para clínicas veterinárias",
+					"x": -106,
+					"y": 201,
+					"w": 288,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": {
+						"var": "v7qzx5j"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "n9qic9p",
+					"type": "text",
+					"name": "Texto 10",
+					"text": "Gerencie sua clínica veterinária de forma  ",
+					"x": -144,
+					"y": 245,
+					"w": 402,
+					"h": 40,
+					"fontSize": 40,
+					"fontWeight": 800,
+					"fontFamily": "Inter",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "lpjy3tk",
+					"type": "text",
+					"name": "Texto 10 (cópia)",
+					"text": "simples e eficiente",
+					"x": -145,
+					"y": 343,
+					"w": 402,
+					"h": 40,
+					"fontSize": 40,
+					"fontWeight": 800,
+					"fontFamily": "Inter",
+					"color": {
+						"var": "v7qzx5j"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "wwmeq52",
+					"type": "text",
+					"name": "Texto 12",
+					"text": "Organize tutores, pets e agendamentos em um só lugar, com praticidade, segurança e mais controle da sua rotina.",
+					"x": -144,
+					"y": 397,
+					"w": 475,
+					"h": 40,
+					"fontSize": 17,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": "#111111B3",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "wtpbyr6",
+					"type": "group",
+					"name": "Botão Conheça",
+					"x": -143,
+					"y": 453,
+					"w": 253,
+					"h": 48,
+					"opacity": 1,
+					"visible": true,
+					"locked": false,
+					"children": [
+						{
+							"id": "7gvj0gy",
+							"type": "rect",
+							"name": "Retângulo 3",
+							"x": -143,
+							"y": 453,
+							"w": 207,
+							"h": 34,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"fill": "#D9D9D9",
+							"stroke": "#111111",
+							"strokeWidth": 0,
+							"radius": 10,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {},
+							"fills": [
+								{
+									"id": "legacy-fill-7gvj0gy",
+									"type": "solid",
+									"color": {
+										"var": "v7qzx5j"
+									},
+									"opacity": 0.6,
+									"visible": true,
+									"blend": ""
+								}
+							]
+						},
+						{
+							"id": "oubhzz5",
+							"type": "text",
+							"name": "Texto 13",
+							"text": "Conheça o sistema",
+							"x": -90,
+							"y": 461,
+							"w": 200,
+							"h": 40,
+							"fontSize": 13,
+							"fontWeight": 600,
+							"fontFamily": "Inter",
+							"color": "#FFFFFF",
+							"align": "left",
+							"lineHeight": 1.25,
+							"letterSpacing": 0,
+							"fill": "transparent",
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"padding": [
+								0,
+								0,
+								0,
+								0
+							],
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"textShadows": [],
+							"filters": {}
+						},
+						{
+							"id": "eflabgk",
+							"type": "image",
+							"name": "Captura de tela 2026-12-04 170152.png",
+							"src": "imagens/Captura de tela 2026-12-04 170152.png",
+							"fit": "cover",
+							"x": -123,
+							"y": 462,
+							"w": 16,
+							"h": 14,
+							"radius": 0,
+							"opacity": 1,
+							"rotation": 0,
+							"visible": true,
+							"locked": false,
+							"shadows": [],
+							"outline": {
+								"width": 0,
+								"style": "solid",
+								"color": "#0D99FF",
+								"offset": 0
+							},
+							"filters": {}
+						}
+					],
+					"filters": {}
+				},
+				{
+					"id": "2445ppa",
+					"type": "rect",
+					"name": "Retângulo 3",
+					"x": 68,
+					"y": 453,
+					"w": 207,
+					"h": 34,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "jqu9q6d"
+					},
+					"strokeWidth": 3,
+					"radius": 10,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": []
+				},
+				{
+					"id": "8fqg3ui",
+					"type": "text",
+					"name": "Texto 13",
+					"text": "Ver como funciona",
+					"x": 121,
+					"y": 461,
+					"w": 200,
+					"h": 40,
+					"fontSize": 13,
+					"fontWeight": 600,
+					"fontFamily": "Inter",
+					"color": "#12656b",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "sxr9s8w",
+					"type": "image",
+					"name": "Captura de tela 2026-12-04 170628.png",
+					"src": "imagens/Captura de tela 2026-12-04 170628.png",
+					"fit": "cover",
+					"x": 90,
+					"y": 461,
+					"w": 22,
+					"h": 17,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "8i46stc",
+					"type": "image",
+					"name": "Dashboard veterinário com pets e laptop.png",
+					"src": "imagens/Dashboard veterinário com pets e laptop.png",
+					"fit": "cover",
+					"x": 304,
+					"y": 124,
+					"w": 906,
+					"h": 480,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {}
+		}
+	],
+	"variables": {
+		"colors": [
+			{
+				"id": "jqu9q6d",
+				"name": "Aqua",
+				"value": "#35c0b5"
+			},
+			{
+				"id": "v7qzx5j",
+				"name": "Verde mais escuro",
+				"value": "#12656b"
+			}
+		],
+		"numbers": []
+	}
+}
